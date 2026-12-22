@@ -1,5 +1,9 @@
 {
     "target_route_type_id": 0,
+    "other_known_route_type_ids": [
+        3
+    ],
+    "other_known_route_type_ids_comment": "Bus agency module(s) released",
     "agency_default_language": "en",
     "default_color": "B83A3F",
     "default_color_comment": "LIGHT RED (from web site CSS)",
